@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Muscat Car Service">
+  <rect width="64" height="64" rx="12" fill="#0B0B0C" />
+  <path
+    d="M8 38.5L13.5 31L23.5 24.5H41.5L51 30.5L56.5 33L57 38.5H50.5M8 38.5H14.5M23.5 38.5H41"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="3"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <circle cx="19" cy="39" r="4.5" fill="#0B0B0C" stroke="#FFD400" stroke-width="2.8" />
+  <circle cx="45.5" cy="39" r="4.5" fill="#0B0B0C" stroke="#FFD400" stroke-width="2.8" />
+</svg>

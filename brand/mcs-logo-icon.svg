@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 64" width="120" height="64" role="img" aria-label="Muscat Car Service car silhouette icon">
+  <rect width="120" height="64" rx="8" fill="#0B0B0C" />
+  <path
+    d="M12 42L21 29.5L39 18H76L95 29L108 33.5L109 42H96.5M12 42H24M41 42H78"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="3.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M36 22.5H73L86 30.5H27L36 22.5Z"
+    fill="none"
+    stroke="#FFFFFF"
+    stroke-width="2"
+    stroke-linejoin="round"
+    opacity="0.7"
+  />
+  <circle cx="32.5" cy="43" r="7" fill="#0B0B0C" stroke="#FFD400" stroke-width="3.4" />
+  <circle cx="87.5" cy="43" r="7" fill="#0B0B0C" stroke="#FFD400" stroke-width="3.4" />
+</svg>
